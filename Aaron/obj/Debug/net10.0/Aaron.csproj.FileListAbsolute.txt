@@ -1,0 +1,14 @@
+C:\Users\alumno\Documents\5 14\Aaron\obj\Debug\net10.0\Aaron.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alumno\Documents\5 14\Aaron\obj\Debug\net10.0\Aaron.AssemblyInfoInputs.cache
+C:\Users\alumno\Documents\5 14\Aaron\obj\Debug\net10.0\Aaron.AssemblyInfo.cs
+C:\Users\alumno\Documents\5 14\Aaron\obj\Debug\net10.0\Aaron.csproj.CoreCompileInputs.cache
+C:\Users\alumno\Documents\5 14\Aaron\bin\Debug\net10.0\Aaron.exe
+C:\Users\alumno\Documents\5 14\Aaron\bin\Debug\net10.0\Aaron.deps.json
+C:\Users\alumno\Documents\5 14\Aaron\bin\Debug\net10.0\Aaron.runtimeconfig.json
+C:\Users\alumno\Documents\5 14\Aaron\bin\Debug\net10.0\Aaron.dll
+C:\Users\alumno\Documents\5 14\Aaron\bin\Debug\net10.0\Aaron.pdb
+C:\Users\alumno\Documents\5 14\Aaron\obj\Debug\net10.0\Aaron.dll
+C:\Users\alumno\Documents\5 14\Aaron\obj\Debug\net10.0\refint\Aaron.dll
+C:\Users\alumno\Documents\5 14\Aaron\obj\Debug\net10.0\Aaron.pdb
+C:\Users\alumno\Documents\5 14\Aaron\obj\Debug\net10.0\Aaron.genruntimeconfig.cache
+C:\Users\alumno\Documents\5 14\Aaron\obj\Debug\net10.0\ref\Aaron.dll
